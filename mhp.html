@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MHP</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:white;
+color:#111827;
+}
+
+/* MENÚ */
+nav{
+background:#111827;
+padding:15px;
+display:flex;
+justify-content:center;
+gap:30px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* HEADER */
+header{
+background:linear-gradient(90deg,#2563EB,#7C3AED);
+color:white;
+text-align:center;
+padding:50px;
+}
+.logo{
+width:120px;
+border-radius:20px;
+background:white;
+padding:10px;
+}
+header h1{
+margin-top:15px;
+}
+header p{
+margin-top:10px;
+}
+.banner{
+background:#F3F4F6;
+padding:30px;
+text-align:center;
+}
+.contenedor{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+padding:40px;
+}
+.card{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+{
+font-size:40px;
+text-align:center;
+color:#7C3AED;
+}
+/*video*/
+.video{
+text-align:center;
+font-size:40px;
+}
+
+/*FORMULARIO */
+form{
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+input,textarea{
+padding:10px;
+border:1px solid gray;
+border-radius:8px;
+}
+button{
+background:#2563EB;
+color:white;
+padding:10px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+/*  BOCETO */
+.boceto{
+width:100%;
+border-radius:10px;
+}
+footer{
+background:#111827;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+
+</style>
+</head>
+<body>
+<nav>
+<a href="#">Inicio</a>
+<a href="#">Funciones</a>
+<a href="#">Video</a>
+<a href="#">Autor</a>
+</nav>
+
+<header>
+<img src="C:\Users\elektra\Pictures\mhp\mhp2.png">
+<h1>MHP</h1>
+<p>
+Convierte tus pendientes en logros.
+</p>
+</header>
+
+<section class="banner">
+<h2>Bienvenido a MHP</h2>
+
+<p>
+Aplicación diseñada para administrar tareas y actividades de forma sencilla.
+</p>
+</section>
+
+<section class="contenedor">
+<div class="card">
+
+<h2>herramientas</h2>
+
+<center>
+  <table>
+    <tr>
+    	<br><br><br>
+      <td><img src="C:\Users\elektra\Pictures\image\grafica.png" width="100" height="100"></td>
+      <td><img src="C:\Users\elektra\Pictures\image\configuracion.png" width="100" height="100	"></td>
+      <td><img src="C:\Users\elektra\Pictures\image\notificacion.png" width="100" height="100	"></td>
+    </tr>
+  </table>
+</center>
+<br>
+<br>
+<br>
+<br>
+<br>
+<p>
+lo mejor de lo mejor	.
+</p>
+</div>
+<div class="card">
+
+<h2>consejos</h2>
+
+<div>
+	<center>
+  <video width="400" controls>
+    <source src="C:\Users\elektra\Pictures\image\video.mp4" type="video/mp4">
+   
+  </video>
+  </center>
+</div>
+
+<p>
+Te invitamos a ver mas videos.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Registro</h2>
+
+<form>
+<input type="text" placeholder="nombre:">
+
+<input type="email" placeholder="Correo:">
+
+<input type="text" placeholder="contraseña:">
+<br><br>
+<center>
+  <table>
+    <tr>
+      <td><a href="https://accounts.google.com/v3/signin/identifier?authuser=0&continue=https%3A%2F%2Fwww.google.com%2F%3Fhl%3Des&ec=futura_exp_og_si_72776762_e&hl=es&flowName=GlifWebSignIn&flowEntry=AddSession&dsh=S-1257666739%3A1780947624753911"><img src="C:\Users\elektra\Pictures\image\descarga.png" width="50" height="40"></a></td>
+      <td><a href="https://x.com/?lang=es"><img src="C:\Users\elektra\Pictures\image\x.png" width="50" height="40"></a></td>
+    </tr>
+  </table>
+</center>
+
+<br><br><br><br>
+
+<button>continuar</button>
+
+</form>
+
+</div>
+
+<div class="card">
+
+<h2>Progreso</h2>
+
+
+<img src="C:\Users\elektra\Pictures\image\grafica.jpeg" class="boceto">
+<br><br><br>
+<h2>fondo</h2>
+<img src="C:\Users\elektra\Pictures\mhp\fondos\patron.png" class="boceto">
+</div>
+</section>
+
+<section class="banner">
+
+<h2>Agradecimientos.</h2>
+
+<p>
+Gracias por entrar a nuestra app esta tiene como proposito ayudarnos entre nosotros y trabajar mutuamente ayudandote a cumplir tus metas.
+</p>
+
+</section>
+<footer>
+<p>
+MHP App @ -2026-
+</p>
+<p>
+creador	: eliel carbajal betancourt
+</p>
+</footer>
+</body>
+</html>
